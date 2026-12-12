@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Deck — a roguelike deckbuilder</title>
+<style>
+  html,body{margin:0;padding:0;background:#120b10;height:100%;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;font-family:Georgia,serif}
+  canvas{width:min(100vw,calc(100vh*1280/480));height:auto;display:block;box-shadow:0 0 60px #000;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" aria-label="Emberfall Deck game canvas"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
